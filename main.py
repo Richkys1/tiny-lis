@@ -1,3 +1,4 @@
+# Patience sorting: d[k] = smallest tail of an increasing subsequence of length k+1
 import os
 from bisect import*
 f=os.listdir('/input')[0]
